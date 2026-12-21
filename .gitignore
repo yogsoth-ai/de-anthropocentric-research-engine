@@ -36,6 +36,7 @@ TODO.md
 .mcp.json
 .claude/commands/
 output/
+/context/
 memory/
 cache/
 CODEX.md
